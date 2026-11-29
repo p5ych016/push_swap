@@ -6,7 +6,7 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 10:30:36 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/11/10 09:00:43 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/11/29 21:37:23 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,7 @@ int	ft_printf(const char *format, ...)
 {
 	va_list	arges;
 	int		i;
-	int		count;
+	int		count; 
 
 	if (!format)
 		return (-1);
