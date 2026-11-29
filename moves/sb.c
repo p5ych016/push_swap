@@ -1,0 +1,1 @@
+//(swap b): Swap the first two elements at the top of stack b.Do nothing if there is only one or no elements.
