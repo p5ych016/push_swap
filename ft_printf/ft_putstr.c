@@ -6,11 +6,11 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 13:46:25 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/11/10 09:03:45 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:03:44 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "../push_swap.h"
 
 int	ft_putstr(char *s)
 {

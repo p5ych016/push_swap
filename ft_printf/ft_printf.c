@@ -6,11 +6,11 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 10:30:36 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/11/29 21:37:23 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/11/30 17:03:23 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "../push_swap.h"
 
 static int	replece(int str, va_list *list)
 {
