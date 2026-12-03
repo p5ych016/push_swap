@@ -6,12 +6,11 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 09:05:35 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/03 13:21:23 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/03 15:49:09 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
-#include <stdio.h>
 
 int check_digit(char *str)
 {
@@ -25,7 +24,7 @@ int check_digit(char *str)
     return 0;
 }
 
-int ft_duplicates(int ac, char **av)
+int ft_duplicates(char **av)
 {
     int i;
     int j;
