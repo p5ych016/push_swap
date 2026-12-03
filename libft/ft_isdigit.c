@@ -6,11 +6,11 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 15:04:17 by username          #+#    #+#             */
-/*   Updated: 2026/10/14 14:25:44 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/02 14:40:44 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
 
 int	ft_isdigit(int c)
 {

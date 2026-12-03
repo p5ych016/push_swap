@@ -6,11 +6,11 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 15:51:25 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/10/27 13:12:40 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/02 14:30:26 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
 
 int	ft_atoi(const char *nptr)
 {

@@ -6,11 +6,11 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 15:04:48 by username          #+#    #+#             */
-/*   Updated: 2026/10/14 14:26:14 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/02 09:27:10 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {

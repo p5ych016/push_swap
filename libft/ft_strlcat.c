@@ -6,11 +6,11 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 15:05:35 by username          #+#    #+#             */
-/*   Updated: 2026/10/14 20:33:51 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/02 09:28:40 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "../push_swap.h"
 
 size_t	ft_strlcat(char *dest, const char *src, size_t dsize)
 {
