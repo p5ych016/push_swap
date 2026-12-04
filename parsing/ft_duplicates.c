@@ -6,7 +6,7 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 09:05:35 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/04 11:19:16 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/04 14:42:56 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,4 +45,12 @@ int ft_duplicates(char **av)
         i++;
     }
     return (0);
+}
+#include <stdio.h>
+
+int main (int ac, char **av)
+{
+    int check = ft_duplicates(av);
+    if(check == 1)
+        printf("error marke");   
 }

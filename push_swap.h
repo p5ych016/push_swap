@@ -6,7 +6,7 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/30 16:59:59 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/03 15:49:33 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/04 15:17:43 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,19 @@
 #define PUSH_SWAP_H
 
 #include <stdlib.h>
+
+typedef struct s_node
+{
+    int             value;
+    struct s_node   *next;
+}   t_node;
+
+
+typedef struct s_stack
+{
+    t_node  *top;
+    int     size;
+}   t_stack;
 
 /*=============ft_printf==============*/
 #include <stdarg.h>

@@ -6,9 +6,9 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 09:05:52 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/02 09:07:34 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/04 15:17:59 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "push_swap.h"
+#include "../push_swap.h"
 
