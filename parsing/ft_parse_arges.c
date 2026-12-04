@@ -17,7 +17,7 @@ char **ft_parse_arges(int ac, char **av)
     int i;
     char **numbers;
     char *str;
-    char tmp;
+    char *tmp;
 
     i = 1;
     str = ft_strdup("");
