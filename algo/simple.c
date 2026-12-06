@@ -74,7 +74,7 @@ static void	push_min_to_b(t_stack **a, t_stack **b)
 
 void	sort_small(t_stack **a, t_stack **b)
 {
-	int	size;
+	int	size;     
 
 	size = stack_size(*a);
 	if (size == 2 && (*a)->index > (*a)->next->index)
