@@ -1,1 +1,0 @@
-//(rotate b): Shift up all elements of stack b by one.The first element becomes the last one.

@@ -3,12 +3,12 @@ NAME = push_swap
 CFLAGS = -Wextra -Wall -Werror
 CC = cc
 
-SRCS = main.c moves/pa.c moves/pb.c moves/ra.c moves/rb.c moves/rr.c moves/rra.c moves/rrb.c \
-	moves/rrr.c moves/sa.c moves/sb.c moves/ss.c \
-	ft_printf/ft_base.c ft_printf/ft_printf.c ft_printf/ft_ptr.c ft_printf/ft_putchar.c \
-	ft_printf/ft_putnbr.c ft_printf/ft_putstr.c ft_printf/ft_strlen.c  \
-	algo/adaptive.c algo/complex.c algo/medium.c algo/simple.c \
-	parsing/ft_parsing.c
+SRCS = main.c \
+	operations/push.c operations/reverse_rotate.c operations/rotate.c operations/swap.c \
+	parsing/check_duplicates.c parsing/ft_split.c parsing/parse_args.c parsing/parse_number.c \
+	stack/free_stack.c stack/init_stack.c stack/new_node.c stack/stack_add_back.c stack/stack_add_front.c \
+	utils/error.c utils/index_stack.c utils/is_sorted.c \
+	
 
 OBJES = $(SRCS:.c=.o)
 
@@ -20,7 +20,7 @@ $(NAME): $(OBJES)
 .PHONY: all clean fclean re
 
 %.o : %.c push_swap.h
-	$(CC) $(FLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) -c $< -o $@
 clean:
 	rm -rf $(OBJES)
 

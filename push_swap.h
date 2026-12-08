@@ -1,26 +1,17 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   push_swap.h                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/30 16:59:59 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/04 15:17:43 by ayouikan         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
-#define PUSH_SWAP_H
+# define PUSH_SWAP_H
 
-#include <stdlib.h>
+# include <unistd.h>
+# include <stdlib.h>
+# include <limits.h>
 
 typedef struct s_node
 {
-    int             value;
-    struct s_node   *next;
-}   t_node;
-
+	int				value;
+	int				index;
+	struct s_node	*next;
+}	t_node;
 
 typedef struct s_stack
 {
@@ -28,28 +19,20 @@ typedef struct s_stack
     int     size;
 }   t_stack;
 
-/*=============ft_printf==============*/
-#include <stdarg.h>
-#include <unistd.h>
-
-int ft_putchar(char c);
-int ft_putnbr(int n);
-int ft_putstr(char *s);
-int ft_base(char *str, unsigned long nb);
-size_t ft_strlen(const char *s);
-int ft_printf(const char *format, ...);
-int ft_ptr(void *p);
-
-/*==============libft===============*/
-char *ft_strjoin(char const *s1, char const *s2);
-size_t ft_strlen(const char *s);
-void *ft_memcpy(void *dest, const void *src, size_t n);
-size_t ft_strlcat(char *dest, const char *src, size_t dsize);
-char *ft_strdup(const char *s);
-int ft_atoi(const char *nptr);
-int ft_isdigit(int c);
-char **ft_split(char const *s, char c);
-int ft_duplicates(char **av);
-char **ft_parse_arges(int ac, char **av);
+//====================STACK============================
+t_node	*new_node(int content);
+void    stack_add_back(t_stack *stack, t_node *new);
+void stack_add_front(t_stack *stack, t_node *new);
+void init_stack(t_stack *stack);
+void free_stack(t_stack *stack);
+//=================PARSING=============================
+int check_duplicates(t_stack *stack , int nbr);
+char **ft_split(char const *s , char c);
+int parse_args(int ac,char **av,t_stack *a);
+int parse_number(char *str , int *number);
+//================ERROR================================
+void error_exit(void);
+void index_stack(t_stack *stack);
+int is_sorted(t_stack *stack);
 
 #endif
