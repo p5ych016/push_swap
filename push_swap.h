@@ -46,5 +46,20 @@ int parse_number(char *str , int *number);
 void error_exit(void);
 void index_stack(t_stack *stack);
 int is_sorted(t_stack *stack);
+//===============OPERATIONS===========================
+void    pa(t_stack *stacka, t_stack *stackb);
+void    pb(t_stack *stacka, t_stack *stackb);
+static t_node *ft_lstlast(t_node *lst);
+static t_node *ft_Search_bef(t_node *lst, t_node *last);
+void rra(t_stack *stacka);
+void rrb(t_stack *stackb);
+void rrr(t_stack *stacka, t_stack *stackb);
+static t_node	*ft_lstlast(t_node *lst);
+void ra(t_stack *stacka);
+void rb(t_stack *stackb);
+void rr(t_stack *stacka, t_stack *stackb);
+void sa(t_stack *stacka);
+void sb(t_stack *stackb);
+void    ss(t_stack *stacka, t_stack *stackb);
 
 #endif
