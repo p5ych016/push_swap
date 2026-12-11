@@ -6,7 +6,7 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/08 05:05:41 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/08 05:05:42 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/10 09:54:39 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,7 +69,7 @@ void sort_small(t_stack *a, t_stack *b)
 {
         if (a->size == 2)
         {
-                if (a->top->index > a->top->index)
+                if (a->top->index > a->top->next->index)
                         sa(a);
         }
         else if (a->size == 3)
