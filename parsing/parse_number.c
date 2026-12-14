@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   parse_number.c                                     :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/08 05:05:31 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/08 05:05:32 by ayouikan         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   parse_number.c                                    :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/12/08 05:05:31 by username         #+#    #+#              */
+/*   Updated: 2026/12/13 10:15:57 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,11 +16,11 @@ static int	parse_digits(char *str, int i, int sign, int *number)
 {
 	long	result;
 	long	limit;
-	int			digit;
+	int		digit;
 
 	result = 0;
 	if (sign == -1)
-	    limit = -(long)INT_MIN;
+		limit = -(long) INT_MIN;
 	else
 		limit = INT_MAX;
 	while (str[i])

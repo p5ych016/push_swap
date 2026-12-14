@@ -1,18 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   reverse_rotate.c                                   :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/08 05:05:12 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/08 05:05:13 by ayouikan         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   reverse_rotate.c                                  :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/12/08 05:05:12 by username         #+#    #+#              */
+/*   Updated: 2026/12/13 10:20:05 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-static t_node *ft_lstlast(t_node *lst)
+static t_node	*ft_lstlast(t_node *lst)
 {
 	if (!lst)
 		return (NULL);
@@ -23,9 +23,9 @@ static t_node *ft_lstlast(t_node *lst)
 	return (lst);
 }
 
-static t_node *ft_Search_bef(t_node *lst, t_node *last)
+static t_node	*ft_search_bef(t_node *lst, t_node *last)
 {
-    	if (!lst)
+	if (!lst)
 		return (NULL);
 	while (lst->next != last)
 	{
@@ -34,62 +34,66 @@ static t_node *ft_Search_bef(t_node *lst, t_node *last)
 	return (lst);
 }
 
-void rra(t_stack *stacka)
+void	rra(t_stack *stacka)
 {
-    t_node  *first;
-    t_node  *bef;
-    t_node  *last;
-    
-    if (!stacka || stacka->size < 2)
-        return ;
-    first = stacka->top;
-    last = ft_lstlast(first);
-    bef = ft_Search_bef(first, last);
-    bef->next = NULL;
-    last->next = first;
-    stacka->top = last;
-}
-void rrb(t_stack *stackb)
-{
-    t_node  *first;
-    t_node  *bef;
-    t_node  *last;
-    
-    if (!stackb || stackb->size < 2)
-        return ;
-    first = stackb->top;
-    last = ft_lstlast(first);
-    bef = ft_Search_bef(first, last);
-    bef->next = NULL;
-    last->next = first;
-    stackb->top = last;
+	t_node	*first;
+	t_node	*bef;
+	t_node	*last;
+
+	if (!stacka || stacka->size < 2)
+		return ;
+	first = stacka->top;
+	last = ft_lstlast(first);
+	bef = ft_search_bef(first, last);
+	bef->next = NULL;
+	last->next = first;
+	stacka->top = last;
+	stacka->rra++;
+	write(1, "rra\n", 4);
 }
 
-void rrr(t_stack *stacka, t_stack *stackb)
+void	rrb(t_stack *stackb)
 {
-    t_node  *firsta;
-    t_node  *befa;
-    t_node  *lasta;
-    t_node  *firstb;
-    t_node  *befb;
-    t_node  *lastb;
-    
-    if (stacka && stacka->size >= 2)
-    {
-        firsta = stacka->top;
-        lasta = ft_lstlast(firsta);
-        befa = ft_Search_bef(firsta, lasta);
-        befa->next = NULL;
-        lasta->next = firsta;
-        stacka->top = lasta;
-    }
-    if (stackb && stackb->size >= 2)
-    {
-        firstb = stackb->top;
-        lastb = ft_lstlast(firstb);
-        befb = ft_Search_bef(firstb, lastb);
-        befb->next = NULL;
-        lastb->next = firstb;
-        stackb->top = lastb;
-    }
+	t_node	*first;
+	t_node	*bef;
+	t_node	*last;
+
+	if (!stackb || stackb->size < 2)
+		return ;
+	first = stackb->top;
+	last = ft_lstlast(first);
+	bef = ft_search_bef(first, last);
+	bef->next = NULL;
+	last->next = first;
+	stackb->top = last;
+	stackb->rrb++;
+	write(1, "rrb\n", 4);
+}
+
+void	rrr(t_stack *stacka, t_stack *stackb)
+{
+	t_node	*first;
+	t_node	*bef;
+	t_node	*last;
+
+	if (stacka && stacka->size >= 2)
+	{
+		first = stacka->top;
+		last = ft_lstlast(first);
+		bef = ft_search_bef(first, last);
+		bef->next = NULL;
+		last->next = first;
+		stacka->top = last;
+	}
+	if (stackb && stackb->size >= 2)
+	{
+		first = stackb->top;
+		last = ft_lstlast(first);
+		bef = ft_search_bef(first, last);
+		bef->next = NULL;
+		last->next = first;
+		stackb->top = last;
+	}
+	stacka->rrr++;
+	write(1, "rrr\n", 4);
 }

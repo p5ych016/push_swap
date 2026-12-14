@@ -1,19 +1,20 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   error.c                                            :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/08 05:06:01 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/08 05:06:02 by ayouikan         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   error.c                                           :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/12/08 05:06:01 by username         #+#    #+#              */
+/*   Updated: 2026/12/13 10:23:21 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-void    error_exit(void)
+void	error_exit(t_stack *a, t_stack *b)
 {
-        write(2, "Error\n", 6);
-        exit(1);
+	free_all(a, b);
+	write(2, "Error\n", 6);
+	exit(1);
 }

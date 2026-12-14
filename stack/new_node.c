@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   new_node.c                                         :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/08 05:05:52 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/08 05:05:53 by ayouikan         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   new_node.c                                        :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/12/13 10:22:31 by username         #+#    #+#              */
+/*   Updated: 2026/12/13 10:22:31 by username        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ t_node	*new_node(int content)
 	new = malloc(sizeof(t_node));
 	if (!new)
 		return (NULL);
-	new -> index = 0;
+	new->index = 0;
 	new->value = content;
 	new->next = NULL;
 	return (new);
