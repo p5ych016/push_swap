@@ -1,4 +1,5 @@
 NAME = push_swap
+B_NAME = checker
 
 CFLAGS = -Wextra -Wall -Werror
 CC = cc
@@ -10,23 +11,35 @@ SRCS = main.c \
 	stack/free_stack.c stack/init_stack.c stack/new_node.c stack/stack_add_back.c stack/stack_add_front.c \
 	utils/compute_disorder.c utils/do_all.c utils/choose_sort.c utils/get_strategy.c utils/free_all.c utils/error.c utils/index_stack.c utils/is_sorted.c utils/bench.c \
 	utils/print.c
-	
+B_SRCS = checker_main.c\
+	checker.c\
+	Checker/operations/push.c Checker/operations/reverse_rotate.c Checker/operations/rotate.c Checker/operations/swap.c\
+	Checker/parsing/check_duplicates.c Checker/parsing/ft_split.c Checker/parsing/parse_args.c Checker/parsing/parse_number.c\
+	Checker/get_next_line/get_next_line_bonus.c Checker/get_next_line/get_next_line_utils_bonus.c\
+	Checker/check_instruction.c Checker/execute_instruction.c Checker/is_sorted.c Checker/read_instructions.c \
+	stack/free_stack.c stack/init_stack.c stack/new_node.c stack/stack_add_back.c stack/stack_add_front.c \
+	utils/free_all.c
 
 OBJES = $(SRCS:.c=.o)
+B_OBJES = $(B_SRCS:.c=.o)
 
-all: $(NAME)
+all: $(NAME) $(B_NAME)
 
 $(NAME): $(OBJES)
 	$(CC) $(CFLAGS) $(OBJES) -o $(NAME)
 
-.PHONY: all clean fclean re
+bonus: $(B_NAME)
 
-%.o : %.c push_swap.h
+$(B_NAME): $(B_OBJES)
+	$(CC) $(CFLAGS) $(B_OBJES) -o $(B_NAME)
+
+.PHONY: all bonus clean fclean re
+%.o : %.c push_swap.h checker.h
 	$(CC) $(CFLAGS) -c $< -o $@
 clean:
-	rm -rf $(OBJES)
+	rm -rf $(OBJES) $(B_OBJES)
 
 fclean: clean
-	rm -rf $(NAME)
+	rm -rf $(NAME) $(B_NAME)
 
 re: fclean all

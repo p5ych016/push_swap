@@ -30,4 +30,5 @@ int	main(int argc, char **argv)
 	if (i == 0)
 		return (0);
 	free_all(a, b);
+	return 0;
 }
