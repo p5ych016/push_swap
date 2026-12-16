@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/08 05:06:13 by username          #+#    #+#             */
-/*   Updated: 2026/12/13 17:05:34 by ayouikan         ###   ########.fr       */
+/*   Created: 2026/12/16 09:47:00 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/16 09:47:01 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -83,7 +83,7 @@ void	adaptive_sort(t_stack *a, t_stack *b);
 double	compute_disorder(t_stack *a);
 //BENCH
 void	print_bench(t_stack *a, t_stack *b, double dis, int strategy);
-//DO_AL_STARCT
+//DO_ALL_STARCT
 typedef struct s_help
 {
 	int	n;

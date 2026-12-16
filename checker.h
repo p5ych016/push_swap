@@ -1,5 +1,17 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   checker.h                                          :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/16 09:46:42 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/16 09:46:43 by ayouikan         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #ifndef CHECKER_H
-#define CHECKER_H
+# define CHECKER_H
 
 # include <unistd.h>
 # include <stdlib.h>
@@ -62,10 +74,11 @@ char	*ft_strjoin(char const *s1, char const *s2);
 size_t	ft_strlen(const char *s);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 
-int check_instruction(char *s);
-int execute_instruction(char *s,t_stack *a,t_stack *b);
-int read_instructions(int fd ,t_stack *a ,t_stack *b);
-int	is_sorted(t_stack *stack);
-int checker(t_stack *a,t_stack *b);
+int		check_instruction(char *s);
+int		execute_instruction(char *s, t_stack *a, t_stack *b);
+int		read_instructions(int fd, t_stack *a, t_stack *b);
+int		is_sorted(t_stack *stack);
+int		checker(t_stack *a, t_stack *b);
+void	free_all(t_stack *a, t_stack *b);
 
-#endif 
+#endif
