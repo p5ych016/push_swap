@@ -13,10 +13,10 @@ SRCS = main.c \
 	utils/print.c
 B_SRCS = checker_main.c\
 	checker.c\
-	Checker/operations/push.c Checker/operations/reverse_rotate.c Checker/operations/rotate.c Checker/operations/swap.c\
-	Checker/parsing/check_duplicates.c Checker/parsing/ft_split.c Checker/parsing/parse_args.c Checker/parsing/parse_number.c\
-	Checker/get_next_line/get_next_line_bonus.c Checker/get_next_line/get_next_line_utils_bonus.c\
-	Checker/check_instruction.c Checker/execute_instruction.c Checker/is_sorted.c Checker/read_instructions.c \
+	bonus_Checker/operations/push.c bonus_Checker/operations/reverse_rotate.c bonus_Checker/operations/rotate.c bonus_Checker/operations/swap.c\
+	bonus_Checker/parsing/check_duplicates.c bonus_Checker/parsing/ft_split.c bonus_Checker/parsing/parse_args.c bonus_Checker/parsing/parse_number.c\
+	bonus_Checker/get_next_line/get_next_line_bonus.c bonus_Checker/get_next_line/get_next_line_utils_bonus.c\
+	bonus_Checker/check_instruction.c bonus_Checker/execute_instruction.c bonus_Checker/is_sorted.c bonus_Checker/read_instructions.c \
 	stack/free_stack.c stack/init_stack.c stack/new_node.c stack/stack_add_back.c stack/stack_add_front.c \
 	utils/free_all.c
 
