@@ -25,6 +25,8 @@ B_OBJES = $(B_SRCS:.c=.o)
 
 all: $(NAME) $(B_NAME)
 
+mandatory: $(NAME)
+
 $(NAME): $(OBJES)
 	$(CC) $(CFLAGS) $(OBJES) -o $(NAME)
 

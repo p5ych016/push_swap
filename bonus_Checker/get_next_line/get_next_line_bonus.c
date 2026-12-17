@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/20 15:52:05 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/16 09:53:02 by ayouikan         ###   ########.fr       */
+/*   Created: 2026/12/16 10:05:58 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/16 10:05:59 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,14 +18,14 @@ static char	*ft_strdup(const char *s)
 	int		i;
 
 	i = 0;
-	str = malloc(ft_strlen(s) + 1);  
+	str = malloc(ft_strlen(s) + 1);
 	if (!str)
 		return (NULL);
 	while (s[i])
 	{
 		str[i] = s[i];
 		i++;
-	}  
+	}
 	str[i] = '\0';
 	return (str);
 }
