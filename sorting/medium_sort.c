@@ -6,7 +6,7 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 09:42:41 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/16 09:42:42 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/20 21:01:45 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,19 +61,25 @@ static size_t	max_position(t_stack *b)
 
 static void	bring_max_top(t_stack *b)
 {
-	int	pos;
+	size_t pos;
 
 	pos = max_position(b);
 	if (pos <= b->size / 2)
 	{
-		while (pos-- > 0)
+		while (pos > 0)
+		{
 			rb(b);
+			pos--;
+		}
 	}
 	else
 	{
 		pos = b->size - pos;
-		while (pos-- > 0)
+		while (pos > 0)
+		{
 			rrb(b);
+			pos--;
+		}
 	}
 }
 
@@ -83,11 +89,13 @@ void	medium_sort(t_stack *a, t_stack *b)
 	size_t	chunk_size;
 	size_t	start;
 	size_t	end;
+	int nbr_chunk;
 
 	if (!a || !b || a->size < 2)
 		return ;
 	total = a->size;
-	chunk_size = (total + 8) / 9;
+	nbr_chunk = ft_sqrt(total);
+	chunk_size = (total + nbr_chunk - 1) / nbr_chunk;
 	start = 0;
 	while (start < total)
 	{

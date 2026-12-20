@@ -6,7 +6,7 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 09:46:42 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/16 09:46:43 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/20 20:55:36 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ typedef struct s_node
 typedef struct s_stack
 {
 	t_node	*top;
-	int		size;
+	size_t	size;
 	int		sa;
 	int		sb;
 	int		ss;
