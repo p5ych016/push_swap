@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/16 09:47:00 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/20 20:40:40 by ayouikan         ###   ########.fr       */
+/*   Created: 2026/12/22 18:11:24 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/22 18:11:25 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,7 +44,6 @@ typedef struct s_stack
 //====================STACK============================
 t_node	*new_node(int content);
 void	stack_add_back(t_stack *stack, t_node *new);
-void	stack_add_front(t_stack *stack, t_node *new);
 void	init_stack(t_stack *stack);
 void	free_stack(t_stack *stack);
 //=================PARSING=============================
@@ -63,6 +62,7 @@ int		do_all(t_stack *a, t_stack *b, int argc, char **argv);
 void	put_str(char *s);
 void	put_nbr(long n);
 void	put_op(char *name, int count, char *end);
+int		small_sort(t_stack *a, t_stack *b);
 //OPERATIONS_FINCTIONS
 void	pa(t_stack *stacka, t_stack *stackb);
 void	pb(t_stack *stacka, t_stack *stackb);
@@ -83,5 +83,8 @@ void	adaptive_sort(t_stack *a, t_stack *b);
 double	compute_disorder(t_stack *a);
 //BENCH
 void	print_bench(t_stack *a, t_stack *b, double dis, int strategy);
-int	ft_sqrt(size_t nb);
+//=====================================
+void	two(t_stack *a);
+void	five(t_stack *a, t_stack *b);
+void	three(t_stack *a);
 #endif

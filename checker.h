@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/16 09:46:42 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/20 20:55:36 by ayouikan         ###   ########.fr       */
+/*   Created: 2026/12/22 18:11:11 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/22 18:11:12 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,7 +60,6 @@ void	ss(t_stack *stacka, t_stack *stackb);
 //====================STACK============================
 t_node	*new_node(int content);
 void	stack_add_back(t_stack *stack, t_node *new);
-void	stack_add_front(t_stack *stack, t_node *new);
 void	init_stack(t_stack *stack);
 void	free_stack(t_stack *stack);
 //===================GET_NEXT_LINE====================
@@ -75,10 +74,10 @@ size_t	ft_strlen(const char *s);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
 
 int		check_instruction(char *s);
-int		execute_instruction(char *s, t_stack *a, t_stack *b);
-int		read_instructions(int fd, t_stack *a, t_stack *b);
+void	execute_instruction(char *s, t_stack *a, t_stack *b);
+int		read_instructions(t_stack *a, t_stack *b);
 int		is_sorted(t_stack *stack);
-int		checker(t_stack *a, t_stack *b);
+void	checker(t_stack *a, t_stack *b);
 void	free_all(t_stack *a, t_stack *b);
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 09:39:49 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/16 09:39:50 by ayouikan         ###   ########.fr       */
+/*   Updated: 2026/12/22 10:54:42 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,7 @@ static int	ft_strcmp(const char *s1, const char *s2)
 	return (((unsigned char *) s1)[i] - ((unsigned char *) s2)[i]);
 }
 
-int	ft_check(char *s)
+static int	ft_check(char *s)
 {
 	if (!ft_strcmp(s, "pa"))
 		return (1);
@@ -56,7 +56,7 @@ int	ft_check(char *s)
 		return (0);
 }
 
-int	execute_instruction(char *s, t_stack *a, t_stack *b)
+void	execute_instruction(char *s, t_stack *a, t_stack *b)
 {
 	if (ft_check(s) == 1)
 		pa(a, b);
@@ -80,5 +80,4 @@ int	execute_instruction(char *s, t_stack *a, t_stack *b)
 		sb(b);
 	else if (ft_check(s) == 11)
 		ss(a, b);
-	return (0);
 }

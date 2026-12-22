@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/16 09:42:34 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/16 09:42:35 by ayouikan         ###   ########.fr       */
+/*   Created: 2026/12/22 18:10:07 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/22 18:10:13 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,6 +50,8 @@ void	radix_sort(t_stack *a, t_stack *b)
 	int	size;
 
 	if (!a || !b)
+		return ;
+	if (small_sort(a, b))
 		return ;
 	size = a->size;
 	if (size < 2)

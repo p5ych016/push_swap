@@ -5,33 +5,44 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/16 09:42:41 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/20 21:01:45 by ayouikan         ###   ########.fr       */
+/*   Created: 2026/12/22 18:10:18 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/22 18:10:20 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "../push_swap.h"
 
-static void	push_chunk(t_stack *a, t_stack *b, size_t start, size_t end)
+static int	chunk(int size)
 {
-	size_t	count;
+	int	i;
 
-	count = end - start;
-	while (count > 0)
+	i = 1;
+	while (i * i <= size)
 	{
-		if (a->top->index >= start && a->top->index < end)
+		i++;
+	}
+	i--;
+	return (2 * i);
+}
+
+static void	push_chunks(t_stack *a, t_stack *b, size_t limit)
+{
+	int	i;
+	int	step;
+
+	step = chunk(a->size + b->size);
+	i = step;
+	while (a->size > 0 && i > 0)
+	{
+		if (a->top->index < limit)
 		{
 			pb(a, b);
-			if (b->top->index < (start + end) / 2)
-			{
+			i--;
+			if (b->top->index < limit - step / 2 && b->top->next)
 				rb(b);
-			}
-			count--;
 		}
 		else
-		{
 			ra(a);
-		}
 	}
 }
 
@@ -59,55 +70,40 @@ static size_t	max_position(t_stack *b)
 	return (max_pos);
 }
 
-static void	bring_max_top(t_stack *b)
+static void	back(t_stack *a, t_stack *b)
 {
-	size_t pos;
+	size_t	pos;
 
-	pos = max_position(b);
-	if (pos <= b->size / 2)
+	while (b->size > 0)
 	{
-		while (pos > 0)
+		pos = max_position(b);
+		if (pos == 0)
+			pa(a, b);
+		else
 		{
-			rb(b);
-			pos--;
-		}
-	}
-	else
-	{
-		pos = b->size - pos;
-		while (pos > 0)
-		{
-			rrb(b);
-			pos--;
+			if (pos <= b->size / 2)
+				rb(b);
+			else
+				rrb(b);
 		}
 	}
 }
 
 void	medium_sort(t_stack *a, t_stack *b)
 {
-	size_t	total;
-	size_t	chunk_size;
-	size_t	start;
-	size_t	end;
-	int nbr_chunk;
+	int		chunks;
+	size_t	limit;
 
-	if (!a || !b || a->size < 2)
+	if (is_sorted(a))
 		return ;
-	total = a->size;
-	nbr_chunk = ft_sqrt(total);
-	chunk_size = (total + nbr_chunk - 1) / nbr_chunk;
-	start = 0;
-	while (start < total)
+	if (small_sort(a, b))
+		return ;
+	chunks = chunk(a->size);
+	limit = chunks;
+	while (a->size > 0)
 	{
-		end = start + chunk_size;
-		if (end > total)
-			end = total;
-		push_chunk(a, b, start, end);
-		start = end;
+		push_chunks(a, b, limit);
+		limit = chunks + limit;
 	}
-	while (b->size > 0)
-	{
-		bring_max_top(b);
-		pa(a, b);
-	}
+	back(a, b);
 }

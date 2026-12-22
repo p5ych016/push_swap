@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: ayouikan <ayouikan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/16 09:42:50 by ayouikan          #+#    #+#             */
-/*   Updated: 2026/12/20 11:41:41 by ayouikan         ###   ########.fr       */
+/*   Created: 2026/12/22 18:10:28 by ayouikan          #+#    #+#             */
+/*   Updated: 2026/12/22 18:10:29 by ayouikan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -70,6 +70,8 @@ void	selection_sort(t_stack *a, t_stack *b)
 	int	pos;
 
 	if (!a || !b)
+		return ;
+	if (small_sort(a, b))
 		return ;
 	while (a->size > 0)
 	{
