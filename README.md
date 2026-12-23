@@ -41,7 +41,6 @@ Run the sorting program:
 ```bash
 ./push_swap 4 2 8 1 5
 ```
-```
 
 The program prints the instructions required to sort the numbers.
 
@@ -117,6 +116,32 @@ Invalid arguments or instructions result in:
 ```text
 Error
 ```
+
+## Testing
+
+The script `test_push_swap.sh` tests `push_swap`. Compile first, then run it from the project folder:
+
+```bash
+make
+bash test_push_swap.sh
+```
+
+Or give it the path to the program:
+
+```bash
+bash test_push_swap.sh path/to/push_swap
+```
+
+It checks error handling, inputs that need no operations, edge cases, all permutations of 3 and 5 numbers, and random lists of 100 and 500 numbers. For the random lists it prints the minimum, average and maximum number of operations, with a score based on the worst case. The script has its own built-in checker, so `make bonus` is not needed.
+
+Options:
+
+```bash
+RUNS=20 bash test_push_swap.sh      # 20 random tests per size (default: 100)
+VALGRIND=1 bash test_push_swap.sh   # also check for memory leaks (needs valgrind)
+```
+
+If a random test fails to sort, its input is saved in `failed_100.txt` or `failed_500.txt`.
 
 ## Available Operations
 
