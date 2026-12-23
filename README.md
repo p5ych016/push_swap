@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by ayouikan and mrouabss.*
+*This project has been created as part of the 42 curriculum by ayouikan.*
 
 # push_swap
 
@@ -297,8 +297,7 @@ push_swap/
     ├── index_stack.c
     ├── is_sorted.c
     └── error.c
-```### AI Usage
-
+```
 ## Resources
 
 ### Documentation and References
@@ -310,7 +309,4 @@ push_swap/
 - [Radix Sort](https://www.geeksforgeeks.org/radix-sort/)
 - [Big-O Cheat Sheet](https://www.bigocheatsheet.com/)
 - [Stack Data Structure](https://en.wikipedia.org/wiki/Stack_(abstract_data_type))
-
-### AI Usage
-
-I turn to AI when I cannot find the information I need from my friends or classmates.
+  
